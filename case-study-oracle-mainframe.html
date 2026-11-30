@@ -22,7 +22,7 @@
     <p class="eyebrow"><span></span> CASE STUDY 01 / CLOUD PIPELINE</p>
     <h1 class="cs-title">Getting Oracle data onto a mainframe, reliably</h1>
     <p class="cs-lede">Data in a modern Oracle database had to reach a mainframe that expects one specific file name, in the right order, every time. The first version worked until files got large and requests arrived together. The redesign has run stably in production and handles 10 GB per request.</p>
-    <div class="facts cs-facts"><div><b>Problem</b><span>Deliver Oracle data to a mainframe through Axway</span></div><div><b>Stack</b><span>Spring Batch, AWS Batch, S3, Lambda, SQS, EKS, Axway, Oracle</span></div><div><b>Status</b><span>Stable in production, 10 GB per request</span></div></div>
+    <div class="facts cs-facts"><div><b>Problem</b><span>Deliver Oracle data to a mainframe through Axway</span></div><div><b>Stack</b><span>Spring Batch, AWS Batch, S3, Lambda (Python), SQS, EKS, Axway, Oracle</span></div><div><b>Status</b><span>Stable in production, 10 GB per request, zero race-condition failures</span></div></div>
 
     <section class="cs-sec">
       <h2>The goal</h2>
@@ -53,7 +53,7 @@
 
     <section class="cs-sec">
       <h2>Outcome</h2>
-      <p>MVP2 solved both problems and became stable in production. Where MVP1 started failing at 2 to 3 GB, the pipeline now handles 10 GB per request, split into about ten files of roughly 1 GB each.</p>
+      <p>MVP2 solved both problems and became stable in production. Where MVP1 started failing at 2 to 3 GB, the pipeline now handles 10 GB per request, split into about ten files of roughly 1 GB each. Race-condition failures dropped to zero.</p>
     </section>
 
     <div class="cs-end"><a class="button text" href="index.html#work">← Back to all case studies</a><a class="button text" href="mailto:mahigohan@gmail.com">Talk about this work <b>↗</b></a></div>
